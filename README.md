@@ -1,0 +1,1 @@
+Registros de electromiografía de superficie del músculo tibial anterior durante una contracción voluntaria máxima (CVM), la marcha y una sentadilla unipodal. La CVM sirve como referencia para expresar la amplitud de la señal durante ambas tareas como porcentaje de la activación máxima registrada.
